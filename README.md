@@ -85,7 +85,7 @@ Os trabalhos podem ser cadastrados e gerenciados dentro das equipes.
 
 ### Perfil do Usuário
 
-O usuário pode consultar e gerenciar suas informações pessoais cadastradas na plataforma.
+O usuário pode consultar e gerenciar suas informações pessoais cadastradas na plataforma, além de verificar mensagens favoritas, histórico de trabalhos e equipes, alterar o idioma e trocar o tema entre escuro e claro.
 
 <p align="center">
   <img src="docs/gifs/perfil.gif" width="300">
