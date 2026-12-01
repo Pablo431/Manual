@@ -37,7 +37,7 @@ O projeto foi desenvolvido como Trabalho de Conclusão de Curso (TCC).
 
 ### Autenticação
 
-O usuário pode realizar seu cadastro e acessar a plataforma utilizando e-mail e senha.
+O usuário pode realizar seu cadastro e acessar a plataforma utilizando e-mail e senha ou logando com a conta google.
 
 <p align="center">
   <img src="docs/gifs/login.gif" width="300">
